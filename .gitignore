@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/
+
+# Logs & env
+*.log
+.env
+.env.*
+!.env.example
+
+# Local editor / agent scratch
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json

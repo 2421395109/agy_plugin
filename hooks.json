@@ -1,0 +1,12 @@
+{
+  "example-session-greeting": {
+    "enabled": false,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./scripts/session-start.sh",
+        "timeout": 5
+      }
+    ]
+  }
+}
